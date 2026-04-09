@@ -1,12 +1,12 @@
 # SkillWiki
 From LLMWiki to SkillWiki
-# SkillWiki - 开源技能共享平台（舆情数据分析专版）
+# SkillWiki - 开源技能共享平台（X数据分析专版）
 
 [![Stars](https://img.shields.io/github/stars/SkillWikiHub/SkillWiki)](https://github.com/SkillWikiHub/SkillWiki)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **一个由 Hermes 自动生成 + LLM 自动维护的多单位协作技能 Wiki**  
-让每个使用「X舆情爬取与分析系统」的单位/个人，都能把实战沉淀的 **Skill（技能）** 贡献出来，共同构建一个**活的、持续进化的舆情智慧库**。
+让每个使用「X数据爬取与分析系统」的单位/个人，都能把实战沉淀的 **Skill（技能）** 贡献出来，共同构建一个**活的、持续进化的舆情智慧库**。
 
 ### ✨ 核心价值
 - 每个单位用户日常使用系统时 → 自动/一键生成 Skill → 提交到中央 Wiki  
